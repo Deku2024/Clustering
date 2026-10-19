@@ -1,0 +1,14 @@
+C:\Users\hirah\Documents\VS-Code\Clustering\bin\Debug\net10.0\Clustering.exe
+C:\Users\hirah\Documents\VS-Code\Clustering\bin\Debug\net10.0\Clustering.deps.json
+C:\Users\hirah\Documents\VS-Code\Clustering\bin\Debug\net10.0\Clustering.runtimeconfig.json
+C:\Users\hirah\Documents\VS-Code\Clustering\bin\Debug\net10.0\Clustering.dll
+C:\Users\hirah\Documents\VS-Code\Clustering\bin\Debug\net10.0\Clustering.pdb
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.AssemblyInfoInputs.cache
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.AssemblyInfo.cs
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.csproj.CoreCompileInputs.cache
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.dll
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\refint\Clustering.dll
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.pdb
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\Clustering.genruntimeconfig.cache
+C:\Users\hirah\Documents\VS-Code\Clustering\obj\Debug\net10.0\ref\Clustering.dll
